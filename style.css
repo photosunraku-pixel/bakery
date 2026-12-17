@@ -1,0 +1,179 @@
+@import "photos.css";
+@font-face{font-family:Roll;src:url(assets/display.ttf)}
+@font-face{font-family:DM;src:url(assets/body.ttf)}
+*{box-sizing:border-box}
+:root{font-size:min(.10845987vw,1.55px);--ink:#351713;--sun:#fbe329;--dark:#372321;scroll-behavior:smooth}
+body,h1,h2,p,blockquote{margin:0}
+body{background:#382421;font:13rem/1.48 DM,sans-serif;color:#160c09;letter-spacing:-.45rem}
+.page{max-width:922rem;margin:auto;background:linear-gradient(#f4ebe6,#fff9f6 32%,white 48%);overflow:hidden;padding-bottom:15rem}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button{font:inherit;border:0;padding:0;background:none;letter-spacing:inherit}
+button:hover,a:hover{filter:brightness(.92);text-decoration:underline}
+.pic{display:block;flex:none;background-image:url(assets/bakery.png);background-repeat:no-repeat}
+.inner,.wide{margin-inline:auto;width:794rem}
+.wide{width:870rem}
+h1,h2,.logo,nav,.btn,.actions,.filters,.track,.tags,strong.price,.featured strong,.score strong,dialog h3{font:normal 14rem/1 Roll,Impact,sans-serif;text-transform:uppercase;letter-spacing:.15rem}
+h1,h2,.track,.featured strong{color:var(--ink)}
+h2{font-size:44rem;line-height:1.1}
+.promo,header,nav,.actions,.feature,.featured,.catalog,.filters,.track,.story,.row,.reviews,.score,.plan,footer,footer div,.tags{display:flex;align-items:center;justify-content:space-between}
+.promo{height:24rem;background:#6026a0;color:white;padding:0 64rem;font:italic 11rem DM}
+header{height:72rem;position:relative;z-index:4}
+.logo{font-size:28rem}
+.logo i{color:#ff702c;font-style:normal;font-size:1.2em}
+nav{gap:26rem;margin:0 75rem 0 auto}
+.btn{background:var(--sun);color:#160c09;display:inline-flex;justify-content:center;align-items:center;border:1.45rem solid;border-radius:42% 48% 44% 50% / 53% 50% 48% 47%;padding:0 16rem;min-height:45rem;white-space:nowrap}
+header .btn{min-height:36rem}
+.bag,.menu{background:white;border-radius:50%;width:34rem;height:34rem;padding:9rem;margin-left:15rem;position:relative}
+.bag small{position:absolute;top:7rem;right:6rem;background:#ff682a;border:1rem solid white;border-radius:50%;min-width:7rem;min-height:7rem;font:10rem DM;color:white}
+.menu{display:none}
+.hero{height:448rem;border-radius:46rem;background:white;padding:25rem 38rem;position:relative;box-shadow:0 5rem 10rem #391c1306}
+h1{font-size:110rem;white-space:nowrap;width:max-content;transform-origin:left;line-height:1.02}
+.hero b{font:normal 17rem Roll;color:white;border-radius:30rem;background:#1b7644;padding:4rem 11rem;display:inline-block;vertical-align:middle}
+.tasty,.crunch{position:absolute;top:66rem;left:208rem;transform:rotate(-11deg)}
+.tasty:before{content:'♨';position:absolute;top:-54rem;left:22rem;color:#ff702c;font-size:25rem;transform:rotate(11deg)}
+.hero .crunch{left:auto;right:78rem;background:#ff712e;transform:rotate(-2deg)}
+.loaf{position:absolute;bottom:19rem;right:47rem;clip-path:polygon(0 29%,23% 29%,22% 18%,24% 17%,22.7% 5.6%,38% 4%,41% 2%,52% 1%,62% 0,62% 29%,100% 29%,100% 100%,0 100%)}
+.hero h2{margin:14rem 0 24rem;font-size:30rem}
+.hero h2 b{background:#11a7de;transform:rotate(4deg)}
+.actions{justify-content:start;gap:20rem;margin-top:46rem}
+.dot:before{content:'';width:6rem;height:6rem;background:white;border-radius:50%;margin-right:6rem}
+.actions .btn{position:relative}
+.actions .btn:after{content:'';position:absolute;background:white radial-gradient(#422 1.4rem,transparent 2rem) 0 0/8rem 8rem;width:27rem;height:27rem;right:-3rem;top:-22rem;transform:rotate(25deg);border-radius:50%}
+.feature{margin-top:37rem;padding-left:10rem;align-items:end}
+.feature>div:last-child{width:381rem}
+.feature h2{font-size:51rem;line-height:1.01}
+.chip{display:inline-block;vertical-align:-4rem}
+.feature p:first-of-type{margin:15rem 0;font-size:14rem}
+.featured{text-align:left;gap:22rem;font-size:18rem}
+.featured small{display:block;font-size:13rem}
+.featured strong{border-left:1.5rem solid;padding-left:21rem;font-size:27rem}
+.feature p:last-child{margin-top:24rem}
+#daily{margin-top:75rem}
+.filters{width:410rem;flex-wrap:wrap;gap:12rem;font-size:17rem}
+.filters button{border-radius:40rem;background:var(--bg);color:var(--fg);display:flex;align-items:center;justify-content:space-between;flex:auto;padding:0 10rem 0 14rem;height:39rem;text-transform:uppercase;gap:10rem}
+.filters span{background:var(--fg);color:white;padding:3rem 9rem;border-radius:20rem;font-size:13rem}
+.filters [aria-pressed=true]{outline:2rem solid var(--fg);outline-offset:2rem}
+.slider{position:relative;margin:39rem 0 0 58rem}
+.track{gap:16rem;justify-content:start;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:none;font-size:22rem;padding-right:16rem}
+.track button{flex:none;width:288rem;scroll-snap-align:start;text-transform:uppercase}
+.track .pic{margin:0 auto 22rem;height:255rem;max-width:100%;border-radius:0 0 40rem 40rem}
+.track .cookies{width:288rem;background-size:400% auto;background-position:93.36% 43.37%;border-radius:0 60rem 60rem 40rem}
+.track .buns,.track .rolls{width:100%;height:auto;aspect-ratio:1.13;border-radius:45rem;object-fit:cover}
+.slider>button{position:absolute;top:120rem;left:-19rem;background:white;width:38rem;height:38rem;border-radius:50%;font:25rem DM;box-shadow:0 2rem 8rem #0001}
+.slider .next{left:auto;right:65rem}
+.story{margin-top:71rem;background:var(--dark);height:371rem;border-radius:60rem;color:white;position:relative;padding:0 68rem;justify-content:start;gap:66rem;overflow:hidden}
+.story h2{color:white;font-size:42rem;line-height:1.02}
+.copy{width:284rem;position:relative}
+.copy p{margin:20rem 0 31rem;max-width:250rem;line-height:1.6}
+.steps{position:absolute;left:39rem;display:grid;gap:5rem}
+.steps button{background:white;border-radius:8rem;width:5rem;height:11rem}
+.steps .selected{height:19rem;background:#ff9756}
+.story:before{content:'❜';position:absolute;left:433rem;top:-13rem;font:90rem Georgia;color:#ff9756;transform:rotate(-45deg)}
+.story:after{content:'';position:absolute;right:-45rem;bottom:-8rem;width:176rem;height:285rem;opacity:.28;background:repeating-radial-gradient(ellipse at bottom,transparent 0 10rem,#eec4b5 11rem,transparent 12rem 20rem);transform:rotate(-32deg);pointer-events:none}
+.special{margin-top:64rem}
+.row h2 span{font-size:30rem;vertical-align:middle}
+.row i{color:#9adce3;font:60rem DM;margin-right:auto;margin-left:24rem}
+.row a:after{position:absolute;content:'';height:1.5rem;width:76rem;background:var(--ink);right:120%}
+.row a{position:relative}
+.gallery{height:420rem;position:relative}
+.gallery>*{position:absolute}
+.stack{left:0;top:86rem}.rolls{left:307rem;top:47rem}.wheat{left:217rem;top:189rem}.chefBox{right:-5rem;top:3rem}
+blockquote{width:220rem;margin:20rem 0 0 70rem;position:relative;line-height:1.6}
+blockquote:before{content:'“';position:absolute;left:-40rem;top:-17rem;font:bold 50rem Georgia;color:#935222}
+cite{display:block;text-align:right;font:16rem DM;margin-top:13rem}
+.reviews{height:256rem;margin-top:70rem;padding:34rem 38rem;background:#a3cfd4;border-radius:44rem;position:relative;overflow:hidden;color:#004f59}
+.reviews>div{height:100%;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.reviews>div:first-child{width:428rem;border-right:1rem solid #45818a}
+.reviews h2,.score strong{color:inherit;font-size:34rem;line-height:1.06}
+.reviews:before{content:'';position:absolute;width:90rem;height:78rem;border:12rem solid #fff8a7;border-radius:50%;left:-10rem;top:-17rem}
+.reviews:after{content:'';position:absolute;right:0;top:0;width:85rem;height:86rem;background:url(assets/bakery.png) 91.8% 88.71%/1204.7% auto;border-radius:50%}
+.plan,.score{justify-content:start;gap:14rem}
+.plan a{margin-left:30rem;text-decoration:underline}
+.score em{font:16rem DM;color:white;letter-spacing:4rem;display:block}
+.tags{width:312rem;flex-wrap:wrap;gap:10rem}
+.tags a{width:97rem;border:1.3rem solid;text-align:center;padding:9rem 0;border-radius:43% 53% 45% 50%}
+footer{margin-top:26rem;background:var(--dark);color:white;height:77rem;padding:0 37rem;border-radius:16rem}
+footer div{gap:12rem}
+footer div a{border:1rem solid;border-radius:5rem;width:29rem;text-align:center;line-height:28rem}
+dialog{border:none;padding:32px;border-radius:24px;width:min(92vw,440px);color:var(--ink);font:16px DM;letter-spacing:0}
+dialog::backdrop{background:#24100db0}
+dialog h3{font-size:34px;margin:0 0 20px}
+dialog .close{position:absolute;right:16px;top:8px;font-size:28px}
+dialog button:not(.close){padding:8px 14px;background:var(--sun);border-radius:24px;margin-top:12px}
+dialog .line{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.line span{flex:1}
+@media(max-width:760px){
+:root{font-size:calc(100vw / 390)}
+.page{padding-bottom:12rem}
+.inner,.wide{width:358rem}
+.promo{justify-content:center;height:28rem;font-size:12rem}
+.promo span,nav,.row i,.row a:after{display:none}
+header{height:64rem}
+header .btn{margin-left:auto;font-size:12rem;padding:0 10rem}
+.menu,.bag{display:block;margin-left:8rem;font:16rem/1 DM}
+nav.open{display:grid;position:absolute;top:55rem;background:white;box-shadow:0 10rem 30rem #3212;width:100%;border-radius:20rem;padding:22rem;font-size:20rem;gap:20rem}
+.hero{padding:22rem 20rem 0;height:585rem;border-radius:28rem}
+h1{font-size:77rem;white-space:normal;line-height:.91;width:auto}
+.tasty{left:194rem;top:75rem}.tasty:before{display:none}
+.hero .crunch{right:17rem;top:140rem}
+.hero b{font-size:13rem;padding:3rem 9rem}
+.hero h2{font-size:24rem;margin:23rem 0 12rem}
+.loaf{width:330rem;right:14rem;bottom:12rem}
+.actions{margin-top:16rem;gap:16rem}
+.actions .btn:after{display:none}
+.feature,.catalog,.story,.reviews,footer{flex-direction:column;align-items:start}
+.feature{padding:0 10rem;margin-top:32rem;gap:16rem}
+.feature .basket{width:300rem;align-self:center}
+.feature>div:last-child{width:100%}
+.feature h2{font-size:43rem}
+.feature p:last-child{margin-top:14rem}
+#daily{margin-top:44rem}
+.catalog{gap:20rem}
+h2{font-size:37rem}
+.filters{width:100%;gap:7rem;font-size:15rem}
+.filters button{padding:0 8rem;gap:3rem}
+.filters span{font-size:12rem;padding:3rem 6rem}
+.slider{margin:22rem 0 0 27rem}
+.slider .next{right:12rem}
+.story{height:auto;padding:24rem;border-radius:35rem;gap:24rem;margin-top:45rem}
+.baker{width:310rem}
+.story h2{font-size:36rem}
+.copy{margin-left:18rem}
+.copy p{margin:15rem 0}
+.steps{left:17rem;top:300rem}
+.special{margin-top:42rem}
+.row h2{font-size:28rem}
+.row h2 span{font-size:18rem}
+.row a{font-size:12rem;padding:0 10rem;min-height:37rem}
+.gallery{height:650rem;margin-top:22rem}
+.stack{width:145rem;top:23rem}.rolls{width:69rem;top:0;left:250rem}.wheat{width:204rem;left:153rem;top:71rem}.chefBox{top:265rem;right:20rem}
+.reviews{height:auto;gap:25rem;margin-top:52rem;padding:25rem;border-radius:28rem}
+.reviews>div{gap:26rem;width:100%}
+.reviews>div:first-child{width:100%;border:0;border-bottom:1rem solid;padding-bottom:20rem}
+.reviews h2{font-size:29rem}
+.plan{gap:9rem;font-size:12rem}
+.plan a{margin-left:auto}
+.tags{width:100%;gap:7rem}
+footer{padding:18rem;height:auto;align-items:center;gap:14rem;margin-top:14rem}
+footer .logo{order:-1}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+/* Fine alignment and masking of photographic details */
+h1{transform:scaleX(1.047)}
+.hero b{text-transform:uppercase}
+.loaf{clip-path:polygon(0 29%,23% 29%,21% 26%,22% 18%,24% 17%,23% 5.8%,38% 5%,42% 3.5%,51% 2.5%,60% 1.5%,61.8% 15%,60% 16%,62% 26%,58% 26%,58% 29%,100% 29%,100% 100%,0 100%)}
+.track .cookies{position:relative;width:256rem;margin-left:0;background-size:400% auto;background-position:93.359375% 43.3663%;border-radius:0 0 10rem 40rem}
+.track .cookies:after{content:'';position:absolute;left:152rem;top:119rem;width:40rem;height:40rem;border-radius:50%;background:url(assets/bakery.png) -819rem -1349rem/1024rem auto;transform:scaleX(-1)}
+.track .stack,.track .wheat{height:auto;margin-block:22rem 22rem;position:static}
+.track button:has(.stack),.track button:has(.wheat){align-self:start}
+.track .buns,.track .rolls{width:240rem;aspect-ratio:125/112}
+.track .buns{aspect-ratio:126/80}
+.story:after{background:url(assets/bakery.png) -635rem -1598rem/1024rem auto;right:0;bottom:0;width:312rem;height:371rem;transform:none;opacity:1;clip-path:polygon(73% 0,100% 0,100% 100%,0 100%,0 91%,28% 88%,28% 75%,66% 72%,68% 49%,51% 47%,69% 31%)}
+.copy{z-index:1}
+.story:before{content:'';background:url(assets/bakery.png) -503rem -1621rem/1024rem auto;width:43rem;height:47rem;left:426rem;top:23rem;transform:none;clip-path:polygon(0 0,100% 0,100% 100%,40% 100%,0 39%)}
+@media(max-width:760px){
+.hero{height:663rem}
+h1{font-size:80rem}
+.hero .crunch{right:20rem;top:131rem}
+.story:after{display:none}
+}
